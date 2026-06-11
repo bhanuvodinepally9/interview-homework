@@ -1,0 +1,11 @@
+mesh:
+  sources:
+    - name: NasaNeo
+      handler:
+        jsonSchema:
+          endpoint: 'https://api.nasa.gov/neo/rest/v1/feed'
+          method: GET
+          argTypeMap:
+            startDate: String
+            endDate: String
+            apiKey: String
