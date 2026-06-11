@@ -1,0 +1,14 @@
+type Query {
+  address(username: String!): Address
+}
+
+type Mutation {
+  createAddress(username: String!, address: AddressInput!): Address
+}
+
+input AddressInput {
+  street: String!
+  city: String!
+  state: String!
+  zipcode: String!
+}
